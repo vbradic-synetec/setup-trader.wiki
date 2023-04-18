@@ -1,4 +1,4 @@
-`
+```
 USE FXDB1_DEV;
     IF NOT EXISTS(SELECT 1 FROM [dbo].[AuthUser] WHERE [UserName] = ''UserManagerTest'')
     BEGIN
@@ -27,7 +27,7 @@ USE FXDB1_DEV;
             EXEC(''UPDATE [dbo].[AppUser] SET [IsUserManager] = 1 WHERE [Forename] = ''''User Manager Test'''' AND [Surname] = ''''Synetec'''' '')
         END
     END
-`
+```
 
 
 `print ''
