@@ -30,7 +30,8 @@ USE FXDB1_DEV;
 ```
 
 
-`print ''
+```
+print ''
     print '---------------------------------------------------------------------------------'
     print 'Removing IP address restrictions for support@synetec.co.uk user'
 
@@ -223,4 +224,5 @@ USE FXDB1_DEV;
 
     UPDATE [dbo].[AppSetting]
         SET [SettingValue] = REPLACE(SettingValue, @oldUrl, @newUrl)
-        WHERE SettingValue like @oldUrl + '%'`
+        WHERE SettingValue like @oldUrl + '%'
+```
